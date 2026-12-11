@@ -165,15 +165,6 @@ Scripts en Python para organizar flujos de información y archivos locales.
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Jermaine0800&theme=dark&background=0D1117&ring=FF465F&fire=FF465F&currStreakLabel=FF465F&hide_border=true" width="70%" />
 </p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jermaine0800&bg_color=0D1117&color=ffffff&line=FF465F&point=ffffff&area=true&hide_border=true" width="100%" />
-</p>
-
-## 🏆 Trofeos
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Jermaine0800&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1" />
-</p>
 
 ---
 
