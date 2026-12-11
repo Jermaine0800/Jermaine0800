@@ -3,18 +3,18 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=900&color=FF465F&center=true&vCenter=true&width=720&lines=Desarrollador+Full+Stack;Landing+pages+para+negocios;Java+%C2%B7+Spring+Boot+%C2%B7+React;Game+Dev+en+Unity+(terror+estilo+PS1)" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=900&color=3DDC4A&center=true&vCenter=true&width=720&lines=Desarrollador+Full+Stack;Landing+pages+para+negocios;Java+%C2%B7+Spring+Boot+%C2%B7+React;Game+Dev+en+Unity+(terror+estilo+PS1)" alt="typing" />
 </p>
 
 <p align="center">
-  <a href="https://reyna-tattoo.web.app/"><img src="https://img.shields.io/badge/Reyna_Tattoo-ver_sitio-B278FF?style=for-the-badge&logo=firebase&logoColor=white" /></a>
-  <a href="https://monterrey-light-night.web.app/"><img src="https://img.shields.io/badge/Monterrey_Light_Night-ver_sitio-FF3C46?style=for-the-badge&logo=unity&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Jermaine0800&style=for-the-badge&color=0D1117&label=VISITAS" />
+  <a href="https://reyna-tattoo.web.app/"><img src="https://img.shields.io/badge/Reyna_Tattoo-ver_sitio-FF7FB0?style=for-the-badge&logo=firebase&logoColor=white" /></a>
+  <a href="https://monterrey-light-night.web.app/"><img src="https://img.shields.io/badge/Monterrey_Light_Night-ver_sitio-FF8A3D?style=for-the-badge&logo=unity&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Jermaine0800&style=for-the-badge&color=4AA3DF&label=VISITAS" />
 </p>
 
 ---
 
-## 🎯 Sobre mí
+## Sobre mí
 
 <table>
 <tr>
@@ -24,12 +24,12 @@
 const gael = {
   rol: "Ingeniería en Desarrollo y Gestión de Software",
   escuela: "UT General Mariano Escobedo",
-  ubicacion: "Nuevo León, México 🇲🇽",
+  ubicacion: "Nuevo León, México",
 
   construyo: [
-    "Landing pages para negocios",
-    "APIs con Spring Boot",
-    "Un juego de terror en Unity (PS1/VHS)",
+ "Landing pages para negocios",
+ "APIs con Spring Boot",
+ "Un juego de terror en Unity (PS1/VHS)",
   ],
 
   stack: {
@@ -40,7 +40,7 @@ const gael = {
   },
 
   antes: "Analista WMS: inventarios, rotación y picking",
-  meta:  "Programar para el mundo 🌎",
+  meta: "Programar para el mundo",
 };
 ```
 
@@ -56,13 +56,13 @@ const gael = {
 
 ---
 
-## 🚀 Proyectos destacados
+## Proyectos destacados
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🖋️ Reyna Tattoo
+### Reyna Tattoo
 Landing para un estudio de tatuajes en Ciénega de Flores, N.L.
 
 <a href="https://reyna-tattoo.web.app/"><img src="https://reyna-tattoo.web.app/img/og-imagen.jpg" width="100%" /></a>
@@ -79,12 +79,12 @@ Landing para un estudio de tatuajes en Ciénega de Flores, N.L.
 
 `React` `JavaScript` `CSS` `Firebase Hosting`
 
-**[▶ Ver sitio](https://reyna-tattoo.web.app/)**
+**[Ver sitio](https://reyna-tattoo.web.app/)**
 
 </td>
 <td width="50%" valign="top">
 
-### 📼 Monterrey Light Night
+### Monterrey Light Night
 Página oficial de mi juego de survival horror (proyecto integrador).
 
 <a href="https://monterrey-light-night.web.app/"><img src="https://monterrey-light-night.web.app/media/img/portada.jpg" width="100%" /></a>
@@ -101,21 +101,21 @@ Página oficial de mi juego de survival horror (proyecto integrador).
 
 `Unity` `C#` `HTML` `CSS` `JavaScript` `Firebase`
 
-**[▶ Ver sitio](https://monterrey-light-night.web.app/)** · [Repo del juego](https://github.com/Jermaine0800/Monterrey-Ligh-Night)
+**[Ver sitio](https://monterrey-light-night.web.app/)** · [Repo del juego](https://github.com/Jermaine0800/Monterrey-Ligh-Night)
 
 </td>
 </tr>
 </table>
 
-**🏭 OSFactor — Sistema de gestión de inventarios** · [osfactor.com.mx](https://osfactor.com.mx/)
+**OSFactor — Sistema de gestión de inventarios** · [osfactor.com.mx](https://osfactor.com.mx/)
 Plataforma completa con React, Node.js, Express, MongoDB y MySQL; esquemas de base de datos para automatizar operaciones y flujos de datos.
 
-**🐍 Automatización de procesos TI**
+**Automatización de procesos TI**
 Scripts en Python para organizar flujos de información y archivos locales.
 
 ---
 
-## 💼 ¿Necesitas una landing page?
+## ¿Necesitas una landing page?
 
 > Hago páginas a la medida para negocios: diseño único, perfectas en celular, botón directo a WhatsApp, galería, precios y ubicación — publicadas y listas para compartir.
 
@@ -130,7 +130,7 @@ Scripts en Python para organizar flujos de información y archivos locales.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,js,react,nodejs,express,html,css,python,cs,dotnet&perline=11" />
@@ -149,25 +149,25 @@ Scripts en Python para organizar flujos de información y archivos locales.
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jermaine0800&theme=github_dark" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jermaine0800&theme=tokyonight" width="100%" />
 </p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jermaine0800&theme=github_dark" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Jermaine0800&theme=github_dark" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jermaine0800&theme=tokyonight" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Jermaine0800&theme=tokyonight" width="49%" />
 </p>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jermaine0800&theme=github_dark" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Jermaine0800&theme=github_dark&utcOffset=-6" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jermaine0800&theme=tokyonight" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Jermaine0800&theme=tokyonight&utcOffset=-6" width="49%" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Jermaine0800&theme=dark&background=0D1117&ring=FF465F&fire=FF465F&currStreakLabel=FF465F&hide_border=true" width="70%" />
+  <img src="https://streak-stats.demolab.com?user=Jermaine0800&theme=dark&background=0D1117&ring=3DDC4A&fire=FF8A3D&currStreakLabel=4AA3DF&hide_border=true" width="70%" />
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:FF465F&height=110&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2A5A,50:4AA3DF,100:3DDC4A&height=110&section=footer" width="100%" />
 </p>
