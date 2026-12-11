@@ -27,9 +27,9 @@ const gael = {
   ubicacion: "Nuevo León, México",
 
   construyo: [
- "Landing pages para negocios",
- "APIs con Spring Boot",
- "Un juego de terror en Unity (PS1/VHS)",
+    "Landing pages para negocios",
+    "APIs con Spring Boot",
+    "Un juego de terror en Unity (PS1/VHS)",
   ],
 
   stack: {
@@ -40,7 +40,7 @@ const gael = {
   },
 
   antes: "Analista WMS: inventarios, rotación y picking",
-  meta: "Programar para el mundo",
+  meta:  "Programar para el mundo",
 };
 ```
 
